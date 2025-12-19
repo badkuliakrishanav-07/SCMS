@@ -1,7 +1,7 @@
 #include "../include/CourseManager.h"
 #include <fstream>
 
-CourseManager::CourseManager (Logger &log): CourseManager(log){}
+CourseManager::CourseManager (Logger &log): log(log){}
 
 void CourseManager::loadCourses() {
     courses.clear();
@@ -146,6 +146,14 @@ void CourseManager::dropStudent() {
     }
 
     cout << "Course not found.\n";
+}
+void CourseManager::printAllCourses() {
+    for (auto &c : courses) {
+        cout << c.courseID << " "
+             << c.title << " "
+             << c.credits << " "
+             << c.capacity << endl;
+    }
 }
 
 

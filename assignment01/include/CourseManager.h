@@ -8,10 +8,10 @@
 class CourseManager {
 private:
     vector<Course> courses;
-    Logger log;
+    Logger &log;
 
 public:
-    CourseManager(Logger &log) {}
+    CourseManager(Logger &log);
 
     void loadCourses();
     void saveCourses();

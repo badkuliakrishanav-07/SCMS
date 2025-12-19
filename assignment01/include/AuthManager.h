@@ -19,6 +19,10 @@ class AuthManager{
 
     bool loginUser();
 
+    string getRole();
+    
+    string getUser();
+
     
 };
 

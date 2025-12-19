@@ -26,9 +26,9 @@ public:
         cout << "Capacity: " << capacity << endl;
         cout << "Enrolled Students: ";
 
-        for (auto &s : enrolledStudents)
+        for (auto &s : enrolledStudents){
             cout << s << " ";
-
+        }
         cout << endl;
     }
 };
