@@ -1,0 +1,32 @@
+[Mon Dec 22 17:35:40 2025] SYSTEM STARTED!
+[Mon Dec 22 17:54:17 2025] SYSTEM STARTED
+[Mon Dec 22 17:54:43 2025] Succedsfully Registered  :krishanav
+[Mon Dec 22 17:54:59 2025] Login success: krishanav (student)
+[Mon Dec 22 17:54:59 2025] LOGIN SUCCESS : krishanav (student)
+[Mon Dec 22 17:56:07 2025] Succedsfully Registered  :tawqeer
+[Mon Dec 22 17:56:16 2025] Login Failed ! - tawqeer
+[Mon Dec 22 17:56:44 2025] Succedsfully Registered  :tawqeer
+[Mon Dec 22 17:56:51 2025] Login success: tawqeer (teacher)
+[Mon Dec 22 17:56:51 2025] LOGIN SUCCESS : tawqeer (teacher)
+[Mon Dec 22 17:57:20 2025] Attendence Viewed for userkrishanav
+[Mon Dec 22 17:57:39 2025] Marks Entered for: krishanav
+[Mon Dec 22 17:57:44 2025] Viewed marks list
+[Mon Dec 22 17:57:46 2025] Viewed marks list
+[Mon Dec 22 17:58:49 2025] Succedsfully Registered  :simmi
+[Mon Dec 22 17:58:55 2025] Login Failed ! - simmi
+[Mon Dec 22 17:59:26 2025] Succedsfully Registered  :simmi
+[Mon Dec 22 17:59:35 2025] Login Failed ! - simmi
+[Mon Dec 22 18:00:14 2025] SYSTEM STARTED
+[Mon Dec 22 18:00:27 2025] Succedsfully Registered  :krrish
+[Mon Dec 22 18:00:53 2025] Succedsfully Registered  :simmi
+[Mon Dec 22 18:00:59 2025] Login Failed ! - simmi
+[Mon Dec 22 18:01:17 2025] Succedsfully Registered  :simmi
+[Mon Dec 22 18:01:29 2025] Login success: simmi (admin)
+[Mon Dec 22 18:01:29 2025] LOGIN SUCCESS : simmi (admin)
+[Mon Dec 22 18:02:13 2025] Course added: 3303
+[Mon Dec 22 18:02:31 2025] Course updated: 3303
+[Mon Dec 22 18:04:12 2025] Book added: 01
+[Mon Dec 22 18:05:54 2025] Succedsfully Registered  :simmi
+[Mon Dec 22 18:06:02 2025] Login success: simmi (admin)
+[Mon Dec 22 18:06:02 2025] LOGIN SUCCESS : simmi (admin)
+[Mon Dec 22 18:06:32 2025] Book added: 01
