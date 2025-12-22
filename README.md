@@ -1,4 +1,4 @@
-Smart Campus Management System (SCMS)
+# Smart Campus Management System (SCMS)
 
 This project is a console-based C++ application developed for Assignment-1 and Assignment-2 of the course Object Oriented Programming using C++.
 
@@ -6,13 +6,13 @@ The system demonstrates the use of OOP concepts, file handling, and logging to m
 
 Student Details
 
-Name: Your Name
+# Name: Krishanav Badkulia
 
-Roll No: Your Roll Number
+# Roll No: 241103002
 
-Course: Object Oriented Programming using C++
+# Course: Object Oriented Programming using C++
 
-Course Code: CST3301
+# Course Code: CST3301
 
 Features
 
